@@ -11,7 +11,7 @@ Este repositório contém um estudo aprofundado sobre o PostgreSQL, com foco em 
    cd postgres
    ```
 
-2. Navegue pelos diretórios para explorar os exemplos e estudos.
+2. Navegue pelos arquivos para explorar os exemplos e notas de estudo.
 
 3. Para executar os scripts SQL, utilize o cliente `psql` ou qualquer ferramenta de sua preferência, como DBeaver ou pgAdmin.
 
